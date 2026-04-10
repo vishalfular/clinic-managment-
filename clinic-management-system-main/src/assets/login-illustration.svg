@@ -1,0 +1,52 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clinic illustration">
+  <defs>
+    <linearGradient id="g1" x1="115" y1="88" x2="845" y2="632" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C1C3" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#6366F1" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="188" y1="168" x2="772" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="blur" x="-60" y="-60" width="1080" height="840" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- soft background blobs -->
+  <g filter="url(#blur)" opacity="0.95">
+    <path d="M163 247C224 115 381 72 500 108C618 144 711 244 707 351C703 459 602 541 473 557C344 573 184 514 140 395C111 317 128 297 163 247Z" fill="url(#g1)" fill-opacity="0.28"/>
+    <path d="M743 129C820 154 862 248 842 331C822 414 740 448 671 431C602 414 557 342 571 265C585 188 666 104 743 129Z" fill="#22C1C3" fill-opacity="0.16"/>
+  </g>
+
+  <!-- main card -->
+  <rect x="150" y="130" width="660" height="460" rx="28" fill="url(#g2)" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+
+  <!-- header -->
+  <rect x="190" y="170" width="220" height="18" rx="9" fill="rgba(255,255,255,0.16)"/>
+  <rect x="190" y="200" width="320" height="14" rx="7" fill="rgba(255,255,255,0.10)"/>
+
+  <!-- mini dashboard tiles -->
+  <rect x="190" y="250" width="240" height="120" rx="18" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+  <rect x="450" y="250" width="320" height="120" rx="18" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+  <rect x="190" y="390" width="580" height="160" rx="18" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+
+  <!-- chart -->
+  <path d="M225 520C263 484 286 472 318 480C351 488 363 520 396 520C429 520 444 468 476 468C508 468 522 496 552 496C582 496 604 450 636 450C668 450 688 480 726 458" stroke="url(#g1)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M225 520C263 484 286 472 318 480C351 488 363 520 396 520C429 520 444 468 476 468C508 468 522 496 552 496C582 496 604 450 636 450C668 450 688 480 726 458" stroke="rgba(255,255,255,0.18)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- doctor badge -->
+  <circle cx="310" cy="310" r="26" fill="rgba(34,193,195,0.18)" stroke="rgba(34,193,195,0.35)"/>
+  <path d="M310 294V326" stroke="#22C1C3" stroke-width="6" stroke-linecap="round"/>
+  <path d="M294 310H326" stroke="#22C1C3" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- small pills -->
+  <rect x="482" y="290" width="56" height="20" rx="10" fill="rgba(99,102,241,0.22)" stroke="rgba(99,102,241,0.35)"/>
+  <rect x="546" y="290" width="72" height="20" rx="10" fill="rgba(14,165,233,0.18)" stroke="rgba(14,165,233,0.30)"/>
+  <rect x="626" y="290" width="92" height="20" rx="10" fill="rgba(34,193,195,0.14)" stroke="rgba(34,193,195,0.25)"/>
+
+  <!-- subtle corner mark -->
+  <path d="M780 158C818 194 826 252 800 296C772 343 712 352 673 314C636 278 640 220 680 182C715 149 752 144 780 158Z" fill="url(#g1)" fill-opacity="0.12"/>
+</svg>
+
